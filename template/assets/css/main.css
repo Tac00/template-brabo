@@ -2660,40 +2660,34 @@ input, select, textarea {
 
 /* Spotlight */
 
-	.spotlight {
-		-moz-align-items: center;
-		-webkit-align-items: center;
-		-ms-align-items: center;
-		align-items: center;
-		display: -moz-flex;
-		display: -webkit-flex;
-		display: -ms-flex;
-		display: flex;
-	}
+	/* Spotlight */
+.spotlight {
+    margin: 2em 0;
+    border-radius: 18px;
+    background: #26303a;
+    box-shadow: 0 2px 16px rgba(0,0,0,0.08);
+    overflow: hidden;
+    border: 1px solid #222c36;
+    display: block;
+}
 
-		.spotlight .image {
-			-moz-order: 1;
-			-webkit-order: 1;
-			-ms-order: 1;
-			order: 1;
-			border-radius: 0;
-			width: 40%;
-		}
+.spotlight .content {
+    width: 100%;
+    padding: 2em;
+    text-align: center;
+}
 
-			.spotlight .image img {
-				border-radius: 0;
-				width: 100%;
-			}
+.spotlight .content .image {
+    width: 100%;
+    margin-bottom: 1.5em;
+}
 
-		.spotlight .content {
-			padding: 2em 4em 0.1em 4em ;
-			-moz-order: 2;
-			-webkit-order: 2;
-			-ms-order: 2;
-			order: 2;
-			max-width: 48em;
-			width: 60%;
-		}
+.spotlight .content .image img {
+    width: 100%;
+    border-radius: 18px 18px 0 0;
+    display: block;
+    margin: 0 auto;
+}
 
 		.spotlight:nth-child(2n) {
 			-moz-flex-direction: row-reverse;
